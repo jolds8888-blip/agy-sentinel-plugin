@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.agy_sentinel/
+.DS_Store

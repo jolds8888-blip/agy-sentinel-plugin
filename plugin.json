@@ -1,0 +1,12 @@
+{
+  "name": "agy-sentinel-plugin",
+  "author": {
+    "name": "jolds8888-blip",
+    "url": "https://github.com/jolds8888-blip"
+  },
+  "homepage": "https://github.com/jolds8888-blip/agy-sentinel-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jolds8888-blip/agy-sentinel-plugin"
+  }
+}
